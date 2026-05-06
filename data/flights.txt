@@ -1,0 +1,28 @@
+2
+AA1234AB
+Volvo FH
+20
+28.5
+Kyiv ATP
+Ivanenko I.I.
+1001
+32000
+2026-05-03
+Lviv
+540
+18
+155
+BC5678CE
+Skoda Octavia
+0.5
+7.2
+Kyiv Office
+Petrenko P.P.
+1002
+26000
+2026-05-04
+Odesa
+475
+0.2
+39
+
